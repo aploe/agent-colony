@@ -538,7 +538,8 @@ image; a correct state alone proves nothing.
 `git config core.hooksPath scripts/git-hooks` turns on a leak check before
 commit and push (`scripts/leak-check.mjs`). It rejects paths that belong in a
 personal working folder and, optionally, lines and commit identities matching
-patterns from a private list.
+patterns from a private list. The pre-commit hook then runs `npm test`;
+`tests/standards.test.mjs` holds the project rules a machine can decide.
 
 ## Origin
 
